@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bhoomika R | Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #4B0082, #6A0DAD, #9B30FF);
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+    header {
+      text-align: center;
+      padding: 80px 20px 40px;
+      animation: fadeInDown 1.5s ease;
+    }
+
+    header h1 {
+      font-size: 2.8em;
+      letter-spacing: 2px;
+    }
+
+    header p {
+      margin: 10px 0;
+      font-size: 1.1em;
+    }
+
+    header a {
+      color: #FFD700;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    nav {
+      background: rgba(0, 0, 0, 0.2);
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      padding: 15px 0;
+      position: sticky;
+      top: 0;
+      backdrop-filter: blur(8px);
+      z-index: 100;
+      animation: fadeIn 2s ease;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+      transition: color 0.3s, transform 0.3s;
+    }
+
+    nav a:hover {
+      color: #FFD700;
+      transform: scale(1.1);
+    }
+
+    section {
+      padding: 60px 10%;
+      background: white;
+      color: #333;
+      margin: 40px auto;
+      border-radius: 15px;
+      max-width: 1100px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+      opacity: 0;
+      transform: translateY(50px);
+      animation: fadeInUp 1.5s forwards;
+    }
+
+    section h2 {
+      color: #4B0082;
+      border-left: 5px solid #4B0082;
+      padding-left: 10px;
+      margin-bottom: 20px;
+      font-size: 1.8em;
+    }
+
+    .skills span {
+      display: inline-block;
+      background: #eee;
+      color: #333;
+      margin: 6px;
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-weight: 500;
+      transition: transform 0.3s, background 0.3s;
+    }
+
+    .skills span:hover {
+      background: #4B0082;
+      color: #fff;
+      transform: scale(1.1);
+    }
+
+    ul {
+      margin-left: 25px;
+      line-height: 1.6em;
+    }
+
+    .project {
+      margin-bottom: 25px;
+      transition: transform 0.3s;
+    }
+
+    .project:hover {
+      transform: scale(1.02);
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: rgba(0,0,0,0.3);
+      color: #fff;
+      font-size: 0.9em;
+      animation: fadeIn 2s ease;
+    }
+
+    /* Animations */
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes fadeInDown {
+      from { opacity: 0; transform: translateY(-40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(60px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 768px) {
+      section { padding: 40px 8%; }
+      header h1 { font-size: 2em; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>BHOOMIKA R</h1>
+    <p>📞 +91-8088325260 | 📧 <a href="mailto:bhoomikasumithra2003@gmail.com">bhoomikasumithra2003@gmail.com</a></p>
+    <p>🔗 <a href="https://linkedin.com/in/BhoomikaR">linkedin.com/in/BhoomikaR</a></p>
+  </header>
+
+  <nav>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#internship">Internship</a>
+    <a href="#projects">Projects</a>
+    <a href="#achievements">Achievements</a>
+  </nav>
+
+  <section id="education">
+    <h2>🎓 Education</h2>
+    <p><strong>Vemana Institute of Technology, Bengaluru</strong></p>
+    <p>B.E. in Information Science (Jun 2021 - Jul 2025)</p>
+    <p><strong>CGPA:</strong> 8.0</p>
+  </section>
+
+  <section id="skills">
+    <h2>💡 Skills</h2>
+    <div class="skills">
+      <span>Python</span>
+      <span>SQL</span>
+      <span>MS Excel</span>
+      <span>Analytics</span>
+      <span>Data Visualization</span>
+      <span>Java</span>
+      <span>Machine Learning</span>
+      <span>Google Analytics</span>
+      <span>Power BI</span>
+      <span>NumPy</span>
+      <span>Pandas</span>
+    </div>
+  </section>
+
+  <section id="internship">
+    <h2>🧠 Internship</h2>
+    <p><strong>Artificial Intelligence and Machine Learning, Dev Minds</strong> <span style="float:right;">Oct 2023 - Sep 2023</span></p>
+    <ul>
+      <li>Assisted in developing and deploying machine learning models for predictive analytics and computer vision.</li>
+      <li>Deployed models into production and monitored performance for continuous improvement.</li>
+    </ul>
+  </section>
+
+  <section id="projects">
+    <h2>💻 Projects</h2>
+    <div class="project">
+      <h3>Hotel Management System</h3>
+      <p><strong>Technologies:</strong> Java, Python, PHP, MySQL</p>
+      <ul>
+        <li>Developed a system for room bookings, check-ins/outs, and billing.</li>
+        <li>Integrated an intuitive front-end for staff to manage guest info and service requests.</li>
+      </ul>
+    </div>
+
+    <div class="project">
+      <h3>Software Testing on Laptop Online Site</h3>
+      <p><strong>Technologies:</strong> Selenium, Python</p>
+      <ul>
+        <li>Tested showroom management software for inventory and billing accuracy.</li>
+        <li>Created and executed test cases to identify and resolve bugs.</li>
+      </ul>
+    </div>
+
+    <div class="project">
+      <h3>Health and Fitness Tracker</h3>
+      <p><strong>Technologies:</strong> Python, HTML, CSS</p>
+      <ul>
+        <li>Developed an app to track workouts, monitor nutrition, and set fitness goals.</li>
+        <li>Implemented personalized fitness plans and progress tracking.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="achievements">
+    <h2>🏅 Achievements</h2>
+    <ul>
+      <li>Participated in multiple athletic sports events.</li>
+      <li>Participated in coding competitions and scored in exams/competitions.</li>
+    </ul>
+  </section>
+
+  <footer>
+    © 2025 Bhoomika R | Built with 💜 HTML & CSS
+  </footer>
+
+  <script>
+    // Fade-in sections as you scroll
+    const sections = document.querySelectorAll("section");
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.style.animationDelay = "0s";
+          entry.target.classList.add("visible");
+        }
+      });
+    }, { threshold: 0.2 });
+    sections.forEach(section => observer.observe(section));
+  </script>
+
+</body>
+</html>
